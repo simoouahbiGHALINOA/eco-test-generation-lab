@@ -1,2 +1,5 @@
-# Stars-bahmutov
-GitHub Stars profile: Gleb Bahmutov (@bahmutov)
+# Gleb Bahmutov
+
+![ Gleb Bahmutov ](https://github.com/bahmutov.png?size=200)
+
+GitHub profile: https://github.com/bahmutov
