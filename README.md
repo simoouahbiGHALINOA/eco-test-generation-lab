@@ -58,13 +58,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🔬 🧪 🧩 💡 🧰 🥨 🦩 Test Generation Lab
+## 🔬 Test Generation Lab
 
-**About:** Test Generation Lab is an ECO-SYS project concept for AI-assisted engineering, documented in a dedicated repository.
+**About 🧪:** Test Generation Lab is an ECO-SYS project concept 🧩 for AI-assisted engineering, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-test-generation-lab/](https://simoouahbighalinoa.github.io/eco-test-generation-lab/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-test-generation-lab/](https://simoouahbighalinoa.github.io/eco-test-generation-lab/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥨
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦩 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
