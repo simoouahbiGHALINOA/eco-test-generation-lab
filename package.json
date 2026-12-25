@@ -1,5 +1,5 @@
 {
-  "name": "eco-test-generation-lab",
+  "name": "@eco/test-generation-lab",
   "version": "1.0.0",
   "private": true,
   "type": "module",
